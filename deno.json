@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "dev": "deno run --watch -N --unstable-kv main.ts",
+    "test": "deno test --unstable-kv --allow-net --allow-read --allow-write --allow-env"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
